@@ -28,6 +28,7 @@ const TOOLS = [
   ["SwiftUI", "swiftui", "be"],
   ["OAuth", "oauth", "be"],
   ["OpenAI", "openai", "be"],
+  ["MCP", "mcp", "be"],
   ["Stripe", "stripe", "be"],
   ["PostgreSQL", "postgresql", "data"],
   ["MSSQL", "mssql", "data"],
@@ -42,6 +43,7 @@ const TOOLS = [
   ["CI/CD", "cicd", "ops"],
   ["Figma", "figma", "ux"],
   ["Adobe XD", "adobe-xd", "ux"],
+  ["Unreal Engine", "unreal-engine", "ux"],
   ["Double Diamond", "double-diamond", "ux"],
 ].map(([label, iconName, category]) => ({ label, icon: icon(iconName), category }));
 
